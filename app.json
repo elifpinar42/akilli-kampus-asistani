@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "omer",
-    "slug": "omer",
+    "name": "Akıllı Kampüs Asistanı",
+    "slug": "akilli-kampus-asistani",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "omer",
+    "scheme": "akillikampus",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
@@ -32,7 +32,12 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-sqlite",
+      "expo-notifications",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-sharing"
     ],
     "experiments": {
       "typedRoutes": true,
