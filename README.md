@@ -17,6 +17,26 @@
   - Doğal dille kayıt (örn. "yarın saat 10'da matematik dersim var"). Kayıt, **kullanıcı onayı olmadan eklenmez**.
 - **Hesap:** E-posta + şifre ile kayıt/giriş (Supabase Auth).
 
+## Ekran görüntüleri
+
+Aşağıdaki görüntüler **gerçek bir Android telefonda, Expo Go ile** alındı (19 Aralık 2026). Bu bir ekran kaydı değil, görüntülerden oluşturulmuş bir slayt animasyonudur: [demo/demo.gif](demo/demo.gif).
+
+![Demo](demo/demo.gif)
+
+| Ana Sayfa | Ders Programı | Takvim |
+| --- | --- | --- |
+| ![Ana Sayfa](demo/02-ana-sayfa.jpg) | ![Ders Programı](demo/01-ders-programi.jpg) | ![Takvim](demo/03-takvim.jpg) |
+
+| Ödevler | Sınavlar | YZ Asistan |
+| --- | --- | --- |
+| ![Ödevler](demo/04-odevler.jpg) | ![Sınavlar](demo/05-sinavlar.jpg) | ![YZ sohbet](demo/06-yz-asistan-sohbet.jpg) |
+
+YZ Asistan'da doğal dille kayıt: eksik bilgiyi sorar, sonra **onay kartı** gösterir. Kayıt ancak "Onayla"ya basınca eklenir.
+
+![Onay kartı](demo/07-yz-asistan-onay-karti.jpg)
+
+Bu görüntülerde **gösterilmeyenler** (telefonda ayrıca denenmeli): bildirimlerin gelmesi, PDF ekleme/açma, PDF özeti ve fotoğraf analizi.
+
 ## Kurulum
 
 Gereksinimler: Node.js 20+ ve telefonda Expo Go.

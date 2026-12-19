@@ -127,8 +127,8 @@ export default function HomeScreen() {
       </Section>
 
       <ThemedText type="small" themeColor="textSecondary" style={styles.footerNote}>
-        Sürüm: Aşama 5 (ders programı, takvim, ödev ve sınav takibi aktif). Bildirimler,
-        PDF notları ve YZ asistanı sırayla eklenecek.
+        Ders programı, takvim, ödev/sınav takibi, bildirimler, PDF notları ve YZ asistanı
+        (giriş ve sunucu gerektirir) bu sürümde bulunur.
       </ThemedText>
     </Screen>
   );

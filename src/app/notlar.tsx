@@ -148,7 +148,7 @@ export default function NotesScreen() {
 
       <ThemedText type="small" themeColor="textSecondary" style={styles.note}>
         “Aç”, PDF’i telefondaki PDF okuyucuda açar (Expo Go uygulama içinde PDF çizemez). Yapay zekâ
-        ile özetleme, sunucu hazır olunca eklenecek; şu an çalışmıyor.
+        ile özetlemek için YZ Asistan sekmesinde giriş yapıp kayıtlı bir not seç.
       </ThemedText>
     </Screen>
   );
